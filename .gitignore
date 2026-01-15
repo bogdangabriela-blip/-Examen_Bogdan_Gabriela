@@ -1,0 +1,4 @@
+# Ignoră imagini și directorul de build  
+*.jpeg  
+*.png  
+dist/
